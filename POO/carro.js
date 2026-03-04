@@ -13,7 +13,7 @@ class Car extends automovel {
             this.setMarca("Audi")
             this.setAno("2026")
 
-            return "Seu Modelo: ", +this.getModelio()+ "A marca Sera: "+ this.getMarca() + "O ano é: "+ this.getAno()
+            return "Seu Modelo: ", +this.getModelo()+ "A marca Sera: "+ this.getMarca() + "O ano é: "+ this.getAno()
         }
 }
 
@@ -22,4 +22,8 @@ class Principal {
         const auto = new Car()
     }
 }
+
+const auto = new Car()
+
+console.log (auto.comprar())
 
